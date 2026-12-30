@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jonathan Souza — Minha história: nada aconteceu de uma hora para outra</title>
+<meta name="description" content="Da curiosidade pela internet nos anos 2000 à criação da Import Money, da Import Finances e do livro Economia Fácil de Entender: erros, aprendizados e recomeços.">
+<meta name="author" content="Jonathan Souza">
+<link rel="canonical" href="https://minhahistoria.importmoney.com/">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://minhahistoria.importmoney.com/">
+<meta property="og:title" content="Jonathan Souza — Minha história">
+<meta property="og:description" content="Nada aconteceu de uma hora para outra. Conheça o caminho até os projetos que construí.">
+<meta property="og:image" content="https://minhahistoria.importmoney.com/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101312">
+<link rel="icon" href="icone.png">
+<link rel="apple-touch-icon" href="icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;600;800&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","name":"Jonathan Souza","birthDate":"1991","url":"https://minhahistoria.importmoney.com/","image":"https://minhahistoria.importmoney.com/compartilhar.jpg","jobTitle":"Empreendedor","description":"Empreendedor, criador de projetos digitais, investimentos e educação financeira."}}</script>
+<script>document.documentElement.className='js'</script>
+<style>:root{
+  --papel:#f5f1e9;--branco:#fdfbf7;--tinta:#161a19;--suave:#525a56;--linha:#d9d2c4;
+  --noite:#101312;--creme:#f5f1e9;--creme-suave:#c3c2b8;
+  --verde:#0b6b54;--verde-vivo:#3dd3a8;
+  --titulo:"Fraunces",Georgia,"Times New Roman",serif;
+  --texto:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --margem:clamp(20px,5vw,72px);--topo:58px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 clamp(17px,1.1vw,19px)/1.75 var(--texto);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:var(--titulo);font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0 0 1.1em;text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--verde-vivo);outline-offset:3px}
+[id]{scroll-margin-top:var(--topo)}
+.pular{position:absolute;left:-999px;top:8px;z-index:60;background:var(--creme);color:var(--tinta);padding:10px 16px}
+.pular:focus{left:8px}
+
+/* topo e índice */
+.topo{position:fixed;inset:0 0 auto;z-index:40;height:var(--topo);display:flex;align-items:center;gap:16px;padding:0 var(--margem);background:rgba(16,19,18,.94);color:var(--creme);font-size:14px}
+.marca{font:600 18px var(--titulo);text-decoration:none;white-space:nowrap}
+.agora{flex:1;text-align:right;color:var(--creme-suave);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.abrir{font:600 14px var(--texto);color:var(--creme);background:none;border:1px solid rgba(245,241,233,.35);border-radius:999px;padding:8px 16px;cursor:pointer}
+.progresso{position:absolute;left:0;right:0;bottom:0;height:2px}
+.progresso i{display:block;height:100%;background:var(--verde-vivo);transform-origin:left;transform:scaleX(0)}
+.indice{position:fixed;z-index:39;top:var(--topo);right:0;bottom:0;width:min(420px,100%);overflow:auto;background:var(--noite);color:var(--creme);padding:16px var(--margem) 40px 28px;box-shadow:-20px 0 60px rgba(0,0,0,.35)}
+.indice[hidden]{display:none}
+.indice ol{list-style:none;margin:0;padding:0}
+.indice a{display:grid;grid-template-columns:112px 1fr;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid rgba(245,241,233,.12);text-decoration:none;font-size:15px;line-height:1.35}
+.indice b{font:400 italic 15px var(--titulo);color:var(--verde-vivo)}
+.indice a:hover{color:var(--verde-vivo)}
+
+/* fundos */
+.escuro{background:var(--noite);color:var(--creme)}
+.branco{background:var(--branco)}
+.escuro :is(.sobre,.marco,em,.destaque,.pergunta){color:var(--verde-vivo)}
+.escuro :is(figcaption){color:var(--creme-suave)}
+
+/* abertura */
+.abertura{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:54fr 46fr;padding-top:var(--topo)}
+.abertura-foto{grid-column:2;grid-row:1;position:relative;min-height:0}
+.abertura-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.abertura-texto{grid-column:1;grid-row:1;align-self:center;padding:40px var(--margem)}
+.selo,.sobre{font:800 13px/1.4 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--verde);margin:0 0 14px}
+.abertura .selo{color:var(--verde-vivo)}
+.abertura h1{font-size:clamp(64px,10vw,156px);line-height:.92;margin-bottom:32px}
+.chamada{font:400 italic clamp(25px,2.6vw,38px)/1.25 var(--titulo);margin-bottom:14px}
+.sub{color:var(--creme-suave);max-width:34ch}
+.descer{display:inline-flex;gap:10px;margin-top:18px;padding:14px 24px;border-radius:999px;background:var(--verde-vivo);color:#06241c;font-weight:800;font-size:15px;text-decoration:none}
+
+/* capítulos, com o fio da linha do tempo */
+.historia{position:relative}
+.capitulo{position:relative;padding:clamp(72px,10vw,150px) var(--margem)}
+.capitulo.continua{padding-top:clamp(56px,7vw,96px)}
+.capitulo::before{content:"";position:absolute;left:calc(var(--margem) / 2);top:0;bottom:0;width:1px;background:currentColor;opacity:.16}
+.cab{max-width:1040px;margin:0 auto clamp(36px,5vw,64px);position:relative}
+.cab h2{font-size:clamp(34px,4.6vw,66px);max-width:17em}
+.capitulo .cab::before{content:"";position:absolute;width:11px;height:11px;border-radius:50%;background:var(--verde-vivo);left:calc(50% - 50vw + var(--margem) / 2 - 5px);top:4px}
+.marco{font:400 clamp(62px,12vw,176px)/.95 var(--titulo);letter-spacing:-.04em;color:var(--verde);margin:0 0 28px}
+.corpo{max-width:1040px;margin:0 auto}
+.corpo + .corpo{margin-top:clamp(40px,5vw,72px)}
+.corpo > * + *{margin-top:clamp(36px,4.5vw,64px)}
+.texto{max-width:62ch}
+.corpo:not(.duas) > :is(.texto,.destaque){margin-left:auto;margin-right:auto}
+.texto p:last-child{margin-bottom:0}
+.abre{font:400 clamp(22px,2vw,28px)/1.45 var(--titulo)}
+.destaque,.pergunta{font:400 italic clamp(24px,2.4vw,34px)/1.3 var(--titulo);color:var(--verde)}
+.destaque{border-left:3px solid currentColor;padding-left:22px;margin:1.4em 0}
+.duas{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,80px);align-items:center}
+.duas > * + *{margin-top:0}
+.invertida > .texto{order:2}
+/* sem a foto ao lado, o texto fica no centro como o resto */
+.duas:not(:has(> .foto)){display:block}
+.duas:not(:has(> .foto)) > .texto{margin-inline:auto}
+
+/* fotografias */
+.foto{margin:0;min-width:0}
+.foto img{width:100%}
+figcaption{font:400 italic 15px/1.5 var(--titulo);color:var(--suave);padding-top:10px}
+.larga img{max-height:82vh;object-fit:cover}
+.tela img{max-height:none;border-radius:10px;border:1px solid var(--linha);box-shadow:0 30px 80px rgba(0,0,0,.22)}
+.par{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.par .foto img{aspect-ratio:4/3;object-fit:cover}
+.tira{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tira img{aspect-ratio:1;object-fit:cover}
+.reserva div{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:8px;padding:24px;border:1px dashed currentColor;background:rgba(11,107,84,.06)}
+.reserva span{font:800 12px var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--verde)}
+.reserva strong{font:400 italic 20px/1.35 var(--titulo);max-width:20ch}
+.reserva.alta div{aspect-ratio:4/5}
+.reserva.larga div{aspect-ratio:21/9}
+
+/* números e listas */
+.resultado{display:flex;align-items:center;gap:clamp(20px,4vw,48px);border-block:1px solid var(--linha);padding:24px 0;max-width:62ch;margin-inline:auto}
+.resultado b{font:400 clamp(110px,18vw,220px)/.9 var(--titulo);color:var(--verde)}
+.resultado span{font:400 italic clamp(21px,2.4vw,32px)/1.35 var(--titulo)}
+.clientes{list-style:none;padding:24px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;border-block:1px solid var(--linha);font:600 clamp(24px,3vw,40px)/1.3 var(--titulo)}
+.clientes li:last-child{font-weight:400;font-style:italic;color:var(--suave)}
+.dores,.pilares{list-style:none;padding:0;counter-reset:n;display:grid;gap:28px}
+.dores{grid-template-columns:1fr 1fr}
+.pilares{grid-template-columns:repeat(3,1fr)}
+:is(.dores,.pilares) li{counter-increment:n;border-top:2px solid var(--verde);padding-top:18px;font:400 clamp(20px,1.9vw,25px)/1.45 var(--titulo)}
+:is(.dores,.pilares) li::before{content:counter(n);display:block;font-size:60px;line-height:1.1;color:var(--verde)}
+.escuro :is(.dores,.pilares) li{border-color:var(--verde-vivo)}
+.escuro :is(.dores,.pilares) li::before{color:var(--verde-vivo)}
+.dias{display:grid;grid-template-columns:repeat(14,1fr);gap:6px}
+.dias i{aspect-ratio:1;border:1px solid rgba(61,211,168,.45);border-radius:3px;font:600 11px var(--texto);font-style:normal;color:var(--creme-suave);display:grid;place-items:center}
+
+/* pausas */
+.pausa{min-height:78vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px;padding:96px var(--margem);text-align:center}
+.pausa > p{font:400 clamp(32px,5.2vw,78px)/1.18 var(--titulo);letter-spacing:-.02em;max-width:18em;margin:0;text-wrap:balance}
+.pausa.verde{background:#0a3d31;color:var(--creme)}
+.pausa.verde em,.pausa.escuro em{color:var(--verde-vivo)}
+.pausa.branco em{color:var(--verde)}
+.pausa .foto{width:min(380px,80vw)}
+.pausa figcaption{text-align:center}
+
+/* momento em tela cheia */
+.momento{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.momento-foto{align-self:stretch}
+.momento-foto .foto,.momento-foto img{height:100%}
+.momento-foto img{object-fit:cover;min-height:100vh}
+.momento-texto{padding:80px var(--margem);max-width:760px}
+.momento h2{font-size:clamp(34px,3.8vw,56px);margin-bottom:32px}
+
+/* projetos */
+.projetos{padding:clamp(80px,10vw,150px) var(--margem);background:var(--papel)}
+.projeto{max-width:1180px;margin:0 auto clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.projeto:last-child{margin-bottom:0}
+.projeto.invertida .vitrine{order:2}
+.projetos .cab{max-width:1180px}
+.vitrine{min-height:380px;display:grid;place-items:center;padding:clamp(20px,3.5vw,48px);border-radius:6px;overflow:hidden}
+.vitrine img{border-radius:8px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.vitrine.escura{background:var(--noite)}
+.vitrine.clara{background:#0b6b54}
+.vitrine.livros{background:#e8e0cf}
+.capas{display:flex;align-items:center;justify-content:center}
+.capas img{width:31%;max-width:210px}
+.capas img:nth-child(2){width:42%;max-width:270px;position:relative;z-index:1;margin:0 -5%}
+.vitrine.mentoria{background:var(--noite);color:var(--verde-vivo);align-content:center}
+.vitrine.mentoria b{font:400 clamp(130px,18vw,240px)/.85 var(--titulo)}
+.vitrine.mentoria span{font:400 italic 36px var(--titulo);color:var(--creme)}
+.ficha h3{font-size:clamp(34px,3.6vw,52px);margin-bottom:18px}
+.botao{display:inline-block;margin-top:8px;padding:14px 24px;border-radius:999px;background:var(--tinta);color:var(--creme);font-weight:800;font-size:15px;text-decoration:none}
+.botao:hover{background:var(--verde)}
+.aguarde{font:400 italic 28px var(--titulo);color:var(--verde)}
+
+/* encerramento */
+.fim{padding:clamp(96px,13vw,190px) var(--margem) 100px}
+.fim-texto{max-width:760px;margin:0 auto}
+.grande{font:400 clamp(32px,4.4vw,62px)/1.2 var(--titulo);letter-spacing:-.02em;margin-bottom:48px}
+.assina{font:600 clamp(40px,5vw,68px)/1.1 var(--titulo);margin:64px 0 8px}
+.cargo{color:var(--creme-suave);font-size:15px}
+.continua-fim{margin-top:56px;font:400 italic 24px var(--titulo);color:var(--verde-vivo)}
+.rodape{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:28px var(--margem) calc(28px + env(safe-area-inset-bottom));border-top:1px solid rgba(245,241,233,.14);font-size:14px}
+.rodape p{margin:0}
+
+/* entrada suave: só com JavaScript e sem "reduzir movimento" */
+@media (prefers-reduced-motion:no-preference){
+  .js .revela{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .js .revela.visto{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+@media (max-width:860px){
+  :root{--margem:24px}
+  .agora{font-size:13px}
+  .marca{font-size:16px}
+  .abertura{display:flex;flex-direction:column}
+  .abertura-foto{aspect-ratio:3/4;max-height:74svh;width:100%;flex:none}
+  .abertura-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(16,19,18,0) 62%,rgba(16,19,18,.82) 82%,var(--noite) 99%)}
+  .abertura-texto{position:relative;margin-top:-96px;align-self:stretch;padding:0 var(--margem) 44px}
+  .abertura h1{margin-bottom:18px}
+  .sub{font-size:16px}
+  .capitulo::before{left:10px}
+  .capitulo .cab::before{left:-19px;width:9px;height:9px}
+  .duas,.momento,.projeto{grid-template-columns:minmax(0,1fr)}
+  .duas > * + *{margin-top:0}
+  .invertida > .texto,.projeto.invertida .vitrine{order:0}
+  .momento-foto img{min-height:0;height:auto}
+  .par,.dores,.pilares{grid-template-columns:1fr}
+  .dias{grid-template-columns:repeat(7,1fr)}
+  .vitrine{min-height:0}
+  .reserva.larga div{aspect-ratio:4/3}
+  .pausa{min-height:64vh}
+}
+@media (max-width:420px){.agora{visibility:hidden}}
+</style>
+</head>
+<body>
+<a class="pular" href="#historia">Pular para a história</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio">Jonathan Souza</a>
+  <span class="agora" aria-hidden="true"></span>
+  <button type="button" class="abrir" aria-expanded="false" aria-controls="indice">Capítulos</button>
+  <div class="progresso" aria-hidden="true"><i></i></div>
+</header>
+
+<nav id="indice" class="indice" aria-label="Capítulos da história" hidden>
+  <ol>
+    <li><a href="#infancia"><b>1991</b> Curiosidade pela tecnologia</a></li>
+    <li><a href="#senac"><b>2011</b> O mundo empresarial</a></li>
+    <li><a href="#gravatas"><b>1º negócio</b> Gravatas e cintos</a></li>
+    <li><a href="#faculdade"><b>Até 2019</b> Administração e imobiliária</a></li>
+    <li><a href="#divulgapao"><b>A franquia</b> Divulgapão</a></li>
+    <li><a href="#dersa"><b>2 anos</b> Setor público</a></li>
+    <li><a href="#conectcar"><b>3 anos e meio</b> ConectCar</a></li>
+    <li><a href="#saida"><b>A virada</b> Casamento e saída da CLT</a></li>
+    <li><a href="#bellas"><b>Transformação</b> Bellas Artes Madeiras</a></li>
+    <li><a href="#familia"><b>Família</b> O negócio digital</a></li>
+    <li><a href="#bolsa"><b>Há 7 anos</b> A bolsa de valores</a></li>
+    <li><a href="#money"><b>Projeto</b> Import Money</a></li>
+    <li><a href="#finances"><b>Projeto</b> Import Finances</a></li>
+    <li><a href="#livro"><b>Projeto</b> Economia Fácil de Entender</a></li>
+    <li><a href="#mentoria"><b>Em breve</b> Mentoria de 28 dias</a></li>
+    <li><a href="#projetos"><b>Hoje</b> Os projetos</a></li>
+  </ol>
+</nav>
+
+<main>
+
+<!-- 1. ABERTURA -->
+<section id="inicio" class="abertura escuro" data-capitulo="">
+  <div class="abertura-foto"><img src="img/hoje-960.webp" srcset="img/hoje-480.webp 480w, img/hoje-960.webp 960w, img/hoje-1086.webp 1086w" sizes="(max-width: 860px) 100vw, 46vw" width="1086" height="1448" alt="Jonathan Souza sorrindo em seu escritório, com livros e computador ao fundo" fetchpriority="high"></div>
+  <div class="abertura-texto">
+    <p class="selo">Minha história</p>
+    <h1>Jonathan<br>Souza</h1>
+    <p class="chamada">Nada aconteceu de uma hora para outra.</p>
+    <p class="sub">Cada experiência, inclusive os fracassos, ajudou a construir o que existe hoje.</p>
+    <a class="descer" href="#historia">Começar a história <span aria-hidden="true">↓</span></a>
+  </div>
+</section>
+
+<div id="historia" class="historia">
+
+<!-- 2. INFÂNCIA -->
+<section id="infancia" class="capitulo" data-capitulo="1991">
+  <div class="cab revela">
+    <p class="marco">1991</p>
+    <p class="sobre">Capítulo 1</p>
+    <h2>Cresci acompanhando a revolução da internet</h2>
+  </div>
+  <div class="corpo duas">
+    <div class="texto revela">
+      <p class="abre">Nasci em 1991. Tive a oportunidade de presenciar o início da popularização da internet, nos anos 2000.</p>
+      <p>Sempre fui uma pessoa muito curiosa. Gostava de fuçar programas, descobrir sites novos, experimentar ferramentas e entender como as coisas funcionavam.</p>
+      <p>Enquanto a internet evoluía, minha curiosidade também crescia.</p>
+      <p>Naquela época, eu não imaginava que essa curiosidade pela tecnologia se tornaria uma das minhas maiores ferramentas para empreender.</p>
+    </div>
+    
+  </div>
+</section>
+
+<!-- 3. FORMAÇÃO -->
+<section id="senac" class="capitulo branco" data-capitulo="2011">
+  <div class="cab revela">
+    <p class="marco">2011</p>
+    <p class="sobre">Capítulo 2</p>
+    <h2>O primeiro contato com o mundo empresarial</h2>
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p class="abre">Em 2011, concluí o Curso Técnico em Administração pelo Senac. Foi ali que me apaixonei pelo mundo empresarial.</p>
+    </div>
+    <figure class="foto larga revela"><img src="img/senac-fala-960.webp" srcset="img/senac-fala-480.webp 480w, img/senac-fala-960.webp 960w, img/senac-fala-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1040px" width="1600" height="1200" alt="Jonathan falando ao microfone numa apresentação do curso técnico, diante de um slide sobre responsabilidades" loading="lazy" decoding="async"><figcaption>Apresentando um trabalho no Senac</figcaption></figure>
+    <div class="texto revela">
+      <p>Comecei a entender como uma empresa funciona, como cresce e o que faz um negócio prosperar. Aprendi sobre marketing, comercial, logística, empreendedorismo e a importância de cada departamento dentro de uma organização.</p>
+      <p>Passei a enxergar as empresas de outra maneira. Não era simplesmente vender um produto ou prestar um serviço: existiam processos, estratégias, pessoas, gestão e inúmeras áreas que precisavam funcionar em conjunto.</p>
+      <p>Esse conhecimento despertou ainda mais minha vontade de empreender.</p>
+    </div>
+    <div class="par revela">
+      <figure class="foto "><img src="img/senac-turma-960.webp" srcset="img/senac-turma-480.webp 480w, img/senac-turma-960.webp 960w, img/senac-turma-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 560px" width="1600" height="1200" alt="Turma do curso técnico em Administração reunida num auditório" loading="lazy" decoding="async"><figcaption>A turma do Técnico em Administração</figcaption></figure>
+      <figure class="foto "><img src="img/senac-grupo-960.webp" srcset="img/senac-grupo-480.webp 480w, img/senac-grupo-960.webp 960w, img/senac-grupo-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 560px" width="1600" height="1200" alt="Grupo de colegas do Senac em um corredor" loading="lazy" decoding="async"><figcaption>Colegas de curso</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PRIMEIROS NEGÓCIOS -->
+<section id="gravatas" class="capitulo" data-capitulo="Primeiro negócio">
+  <div class="cab revela">
+    <p class="marco">R$ 1 mil</p>
+    <p class="sobre">Capítulo 3</p>
+    <h2>Meu primeiro negócio: um e-commerce de gravatas e cintos</h2>
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p class="abre">Eu comprava os produtos na região da 25 de Março, em São Paulo, e revendia pela internet.</p>
+      <p>Naquela época, já fazia anúncios no Instagram e no Google Ads. Vale lembrar que o Instagram ainda era uma rede social praticamente voltada só para fotografias.</p>
+    </div>
+    <figure class="foto larga revela"><img src="img/gravatas-960.webp" srcset="img/gravatas-480.webp 480w, img/gravatas-960.webp 960w, img/gravatas-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1040px" width="1600" height="1200" alt="Três gravatas com nó, sobre uma camisa social" loading="lazy" decoding="async"><figcaption>As gravatas do meu primeiro e-commerce</figcaption></figure>
+    <div class="tira revela">
+      <figure class="foto "><img src="img/gravata-azul-rosa-960.webp" srcset="img/gravata-azul-rosa-480.webp 480w, img/gravata-azul-rosa-960.webp 960w, img/gravata-azul-rosa-1600.webp 1600w" sizes="(max-width: 800px) 33vw, 340px" width="1600" height="1200" alt="Gravata enrolada com xadrez azul e rosa" loading="lazy" decoding="async"></figure>
+      <figure class="foto "><img src="img/gravata-marinho-960.webp" srcset="img/gravata-marinho-480.webp 480w, img/gravata-marinho-960.webp 960w, img/gravata-marinho-1600.webp 1600w" sizes="(max-width: 800px) 33vw, 340px" width="1600" height="1200" alt="Gravata enrolada azul-marinho" loading="lazy" decoding="async"></figure>
+      <figure class="foto "><img src="img/gravata-xadrez-960.webp" srcset="img/gravata-xadrez-480.webp 480w, img/gravata-xadrez-960.webp 960w, img/gravata-xadrez-1600.webp 1600w" sizes="(max-width: 800px) 33vw, 340px" width="1600" height="1200" alt="Gravata enrolada xadrez preta e cinza" loading="lazy" decoding="async"></figure>
+    </div>
+    <div class="texto revela">
+      <p>O negócio começou a funcionar muito bem para mim. Cheguei a faturar aproximadamente R$ 1 mil em um mês.</p>
+      <p>Pode parecer pouco hoje, mas naquela época representava muito. Eu estava vendo algo que tinha criado começar a dar resultado.</p>
+    </div>
+    <div class="par revela">
+      <figure class="foto "><img src="img/gravatas-caixas-960.webp" srcset="img/gravatas-caixas-480.webp 480w, img/gravatas-caixas-960.webp 960w, img/gravatas-caixas-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 560px" width="1600" height="1200" alt="Seis gravatas embaladas com laços, prontas para envio" loading="lazy" decoding="async"><figcaption>Pedidos embalados um a um</figcaption></figure>
+      <figure class="foto "><img src="img/pedido-960.webp" srcset="img/pedido-480.webp 480w, img/pedido-960.webp 960w, img/pedido-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 560px" width="1600" height="1200" alt="Duas gravatas com laço sobre caixas de papelão" loading="lazy" decoding="async"><figcaption>Mais um pedido saindo</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<aside class="pausa verde"><p class="revela">“Meu primeiro negócio faturava R$ 1 mil por mês.<br><em>E eu estava realizado.</em>”</p></aside>
+
+<section class="capitulo continua" data-capitulo="Primeiro negócio">
+  <div class="corpo">
+    <div class="texto revela">
+      <p>Mas aconteceu uma situação curiosa. Nesse período, comecei meu primeiro relacionamento amoroso.</p>
+      <p>Como trabalhava de casa, no e-commerce, fiquei com receio de que minha namorada interpretasse aquilo como falta de vontade de conseguir um emprego tradicional.</p>
+      <p>Aos poucos, fui diminuindo minha dedicação, encerrei as vendas e comecei a trabalhar como motorista de aplicativo até conseguir um emprego CLT.</p>
+      <p class="destaque">Às vezes, a gente escolhe o caminho mais seguro e deixa para trás aquilo que realmente gosta de fazer.</p>
+      <p>Hoje consigo enxergar que foi uma decisão que mudou minha trajetória. Mas aquele primeiro negócio deixou algo comigo: a paixão por vender, criar algo do zero e assistir a um negócio crescer. Todo empreendedor sabe como é gratificante ver uma ideia ganhar forma.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faculdade" class="capitulo branco" data-capitulo="Até 2019">
+  <div class="cab revela">
+    <p class="marco">2019</p>
+    <p class="sobre">Capítulo 4</p>
+    <h2>A escolha da faculdade e a formação em Administração</h2>
+  </div>
+  <div class="corpo duas invertida">
+    <div class="texto revela">
+      <p class="abre">Depois de concluir o curso técnico, precisei decidir qual faculdade faria.</p>
+      <p>Lembro que conversei com meu pai e expliquei que não queria escolher uma área extremamente específica. Na minha cabeça, conhecer diferentes áreas de uma empresa aumentaria minhas possibilidades profissionais.</p>
+      <p>Foi assim que escolhi Administração. Concluí a graduação em 2019 e, durante esse período, também tive experiências profissionais importantes.</p>
+    </div>
+    <figure class="foto revela"><img src="img/faculdade-960.webp" srcset="img/faculdade-480.webp 480w, img/faculdade-960.webp 960w, img/faculdade-1600.webp 1600w" sizes="(max-width: 800px) 100vw, 560px" width="1600" height="1200" alt="Jonathan com três pessoas em uma sala da faculdade" loading="lazy" decoding="async"><figcaption>Nos tempos da faculdade de Administração</figcaption></figure>
+  </div>
+</section>
+
+<section class="capitulo" data-capitulo="Faculdade">
+  <div class="cab revela">
+    <p class="sobre">Capítulo 5</p>
+    <h2>Por dentro do mercado imobiliário</h2>
+  </div>
+  <div class="corpo duas">
+    <div class="texto revela">
+      <p class="abre">Durante a faculdade, estagiei em uma imobiliária, trabalhando como secretário.</p>
+      <p>Foi uma oportunidade para conhecer o mercado por dentro. Aprendi como funcionava a operação de uma imobiliária, o relacionamento com clientes e o processo comercial.</p>
+      <p>Cheguei, inclusive, a apresentar imóveis para possíveis compradores. Mais uma experiência que ampliou minha visão sobre negócios e vendas.</p>
+    </div>
+    <figure class="foto revela"><img src="img/imobiliaria-804.webp" srcset="img/imobiliaria-480.webp 480w, img/imobiliaria-804.webp 804w" sizes="(max-width: 800px) 100vw, 560px" width="804" height="603" alt="Jonathan com dois colegas no escritório da imobiliária" loading="lazy" decoding="async"><figcaption>Na imobiliária onde estagiei</figcaption></figure>
+  </div>
+</section>
+
+<section id="divulgapao" class="capitulo branco" data-capitulo="Divulgapão">
+  <div class="cab revela">
+    <p class="marco">2 anúncios</p>
+    <p class="sobre">Capítulo 6</p>
+    <h2>Divulgapão: o negócio que parecia perfeito, mas não deu certo</h2>
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p class="abre">Minha vontade de empreender continuava muito forte. Decidi então comprar, junto com meu primo, uma franquia de publicidade de Curitiba chamada Divulgapão.</p>
+      <p>Funcionava assim: adquiríamos os direitos comerciais de uma região e oferecíamos a comerciantes espaços publicitários nos sacos de pão distribuídos pelas padarias.</p>
+      <p>Nossa região era o Jardim Paulista, um bairro nobre de São Paulo, com muitos estabelecimentos. Na nossa cabeça, tínhamos encontrado uma oportunidade incrível: os comerciantes poderiam divulgar suas marcas diretamente na mesa dos consumidores.</p>
+    </div>
+    <figure class="foto larga revela"><img src="img/pao-caixas-960.webp" srcset="img/pao-caixas-480.webp 480w, img/pao-caixas-960.webp 960w, img/pao-caixas-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1040px" width="1600" height="900" alt="Caixas cheias de sacos de pão com anúncios impressos" loading="lazy" decoding="async"><figcaption>Os sacos de pão com os anúncios</figcaption></figure>
+    <div class="texto revela">
+      <p>Fazíamos parcerias com padarias, entregando os sacos de pão de graça em troca de poder vender os espaços publicitários.</p>
+      <p>Começamos a trabalhar. Batemos de porta em porta, fizemos inúmeras ligações e tentamos apresentar o negócio para comerciantes.</p>
+    </div>
+    <p class="resultado revela"><b>2</b><span>anúncios fechados em aproximadamente dois a três meses.</span></p>
+    <div class="texto revela">
+      <p>Foi um grande fracasso. Percebemos que o modelo não estava funcionando como imaginávamos e decidimos desistir.</p>
+      <p class="destaque">Uma boa ideia no papel não significa necessariamente um bom negócio na prática.</p>
+    </div>
+    <figure class="foto larga revela"><img src="img/pao-padaria-960.webp" srcset="img/pao-padaria-480.webp 480w, img/pao-padaria-960.webp 960w, img/pao-padaria-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1040px" width="1600" height="900" alt="Saco de pão com publicidade sobre a balança de uma padaria" loading="lazy" decoding="async"><figcaption>O anúncio chegando ao balcão da padaria</figcaption></figure>
+  </div>
+</section>
+
+<aside class="pausa escuro"><p class="revela">“A melhor localização de São Paulo<br><em>não foi suficiente para salvar nosso negócio.</em>”</p></aside>
+
+<!-- 5. EXPERIÊNCIAS PROFISSIONAIS -->
+<section id="dersa" class="capitulo" data-capitulo="Setor público">
+  <div class="cab revela">
+    <p class="marco">2 anos</p>
+    <p class="sobre">Capítulo 7</p>
+    <h2>No setor público, descobri o que eu não queria</h2>
+  </div>
+  <div class="corpo duas">
+    <div class="texto revela">
+      <p class="abre">Depois da franquia, estagiei durante dois anos na DERSA, órgão responsável pela administração de projetos e construção de rodovias no estado de São Paulo.</p>
+      <p>Ali conheci o funcionamento do setor público. Mas percebi que aquele ambiente não combinava comigo.</p>
+      <p>Sempre gostei de inovação, de criar coisas novas, melhorar processos e buscar eficiência. O que eu enxergava era um ambiente muito burocrático, engessado e com pouca disposição para mudanças.</p>
+      <p>Não me identificava com aquela cultura profissional. Quando meu contrato de estágio terminou, precisei procurar uma nova oportunidade.</p>
+    </div>
+    <figure class="foto revela"><img src="img/dersa-960.webp" srcset="img/dersa-480.webp 480w, img/dersa-960.webp 960w, img/dersa-1200.webp 1200w" sizes="(max-width: 800px) 100vw, 560px" width="1200" height="900" alt="Mesa de escritório coberta de papéis e pastas" loading="lazy" decoding="async"><figcaption>Minha mesa na época da DERSA</figcaption></figure>
+  </div>
+</section>
+
+<section id="conectcar" class="capitulo branco" data-capitulo="ConectCar">
+  <div class="cab revela">
+    <p class="marco">3 anos e meio</p>
+    <p class="sobre">Capítulo 8</p>
+    <h2>ConectCar: o poder de uma boa gestão, aprendido na prática</h2>
+  </div>
+  <div class="corpo duas invertida">
+    <div class="texto revela">
+      <p class="abre">Depois de aproximadamente dois meses fazendo entrevistas, consegui uma oportunidade no departamento jurídico da ConectCar.</p>
+      <p>Sempre conquistei minhas oportunidades profissionais por conta própria, usando sites de emprego.</p>
+      <p>Lá tive uma experiência que mudou minha maneira de enxergar a gestão. Acompanhei uma transformação importante: pude observar o trabalho do CEO Felix Cardamone, que admiro muito, e a evolução dos indicadores da companhia.</p>
+      <p>Vi uma empresa sair de uma operação praticamente off-line para uma estrutura muito mais digital. Aprendi o quanto uma boa gestão pode transformar os resultados.</p>
+    </div>
+    
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p>Aprendi também algo que considero extremamente importante: o reconhecimento das pessoas. Um bom ambiente de trabalho, uma cultura saudável, benefícios e reconhecimento podem fazer tanta diferença quanto o próprio salário.</p>
+      <p>Quando alguém gosta de trabalhar numa empresa, sente que faz parte de algo e é valorizado, sua disposição para contribuir com o crescimento do negócio muda completamente.</p>
+      <p class="destaque">Cultura empresarial não é apenas um discurso bonito. Ela tem impacto direto na operação e nos resultados.</p>
+    </div>
+  </div>
+</section>
+
+<aside class="pausa verde"><p class="revela">“Foi trabalhando em uma grande empresa que entendi<br><em>o verdadeiro poder de uma boa gestão.</em>”</p></aside>
+
+<!-- 6. SAÍDA DA CLT -->
+<section id="saida" class="momento escuro" data-capitulo="A virada">
+  <div class="momento-foto revela"><figure class="foto "><img src="img/casamento-alto-891.webp" srcset="img/casamento-alto-480.webp 480w, img/casamento-alto-891.webp 891w" sizes="(max-width: 860px) 100vw, 50vw" width="891" height="1280" alt="Jonathan e Pâmela se beijando no alto de uma montanha, no dia do casamento" loading="lazy" decoding="async"></figure></div>
+  <div class="momento-texto revela">
+    <p class="sobre">Capítulo 9</p>
+    <h2>A decisão de sair da CLT e empreender de novo</h2>
+    <p>Durante a pandemia, me casei com Pâmela Pissutti. Naquele período, trabalhava em home office na ConectCar.</p>
+    <p>Depois de três anos e meio na empresa, comecei a perceber que estava entrando em uma zona de conforto.</p>
+    <p>Ao mesmo tempo, minha esposa trabalhava na fábrica de caixas de MDF do pai dela, a Bellas Artes Madeiras. Eu enxergava uma oportunidade de transformar aquele negócio: via potencial nos produtos, na qualidade do acabamento e na possibilidade de profissionalizar a empresa.</p>
+    <p>Foi então que decidi sair da ConectCar e dedicar minha energia à Bellas Artes Madeiras.</p>
+  </div>
+</section>
+
+<aside class="pausa branco com-foto">
+  <figure class="foto revela"><img src="img/casamento-960.webp" srcset="img/casamento-480.webp 480w, img/casamento-960.webp 960w, img/casamento-981.webp 981w" sizes="(max-width: 800px) 80vw, 380px" width="981" height="1280" alt="Jonathan abraçando Pâmela, os dois sorrindo, vestidos de noivos" loading="lazy" decoding="async"><figcaption>Pâmela e eu</figcaption></figure>
+  <p class="revela">“Não queria apenas trabalhar em uma empresa.<br><em>Queria construir algo meu.</em>”</p>
+</aside>
+
+<section id="bellas" class="capitulo" data-capitulo="Bellas Artes">
+  <div class="cab revela">
+    <p class="marco">B2B</p>
+    <p class="sobre">Capítulo 10</p>
+    <h2>Bellas Artes: do artesanato a uma fábrica de brindes corporativos</h2>
+  </div>
+  <div class="corpo duas">
+    <div class="texto revela">
+      <p class="abre">Minha primeira iniciativa foi transformar a identidade visual da empresa. O logotipo antigo remetia a um design dos anos 1990.</p>
+      <p>Minha esposa, que estudou Design Gráfico, desenvolveu uma nova identidade, que transmitia confiança, comprometimento e profissionalismo.</p>
+    </div>
+    <figure class="foto revela"><img src="img/ba-placa-960.webp" srcset="img/ba-placa-480.webp 480w, img/ba-placa-960.webp 960w, img/ba-placa-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 560px" width="1280" height="960" alt="Logotipo da Bellas Artes Madeiras na parede" loading="lazy" decoding="async"><figcaption>A nova identidade visual</figcaption></figure>
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p>Depois percebi outro problema. Os produtos tinham um acabamento excelente, praticamente uma obra de arte, mas os clientes não conseguiam enxergar essa qualidade.</p>
+      <p>Decidi criar um site profissional, que transmitisse credibilidade e mostrasse o acabamento em detalhes. Também comecei a desenvolver relatórios financeiros para entender melhor o negócio.</p>
+    </div>
+    <figure class="foto larga revela"><img src="img/ba-loja-960.webp" srcset="img/ba-loja-480.webp 480w, img/ba-loja-960.webp 960w, img/ba-loja-1280.webp 1280w" sizes="(max-width: 1100px) 100vw, 1040px" width="1280" height="742" alt="Showroom da Bellas Artes Madeiras com prateleiras de caixas de MDF" loading="lazy" decoding="async"><figcaption>O showroom com os produtos</figcaption></figure>
+    <div class="texto revela">
+      <p>Foi quando descobrimos algo importante: <strong>as vendas para empresas geravam muito mais faturamento do que as vendas para pessoas físicas.</strong></p>
+      <p>A partir daí, mudamos a estratégia. Direcionamos o posicionamento para o mercado B2B, nos anúncios, no site e no atendimento. Na prática, deixamos de ser uma empresa focada em artesanato e passamos a nos posicionar como uma fábrica de brindes corporativos.</p>
+      <p>Conseguimos atender grandes empresas, como:</p>
+    </div>
+    <ul class="clientes revela" aria-label="Algumas empresas atendidas">
+      <li>Coca-Cola</li><li>Chilli Beans</li><li>Jasmine</li><li>Panini</li><li>Sicoob</li><li>e outras</li>
+    </ul>
+    <figure class="foto larga revela"><img src="img/ba-time-960.webp" srcset="img/ba-time-480.webp 480w, img/ba-time-960.webp 960w, img/ba-time-1024.webp 1024w" sizes="(max-width: 1100px) 100vw, 1040px" width="1024" height="768" alt="Jonathan, Pâmela grávida e um homem no showroom da Bellas Artes, com caixas personalizadas de marcas" loading="lazy" decoding="async"><figcaption>No showroom, entre os brindes personalizados</figcaption></figure>
+    <div class="texto revela">
+      <p>Foi uma transformação empresarial muito importante. Mas nem tudo foi crescimento.</p>
+      <p>Depois de aproximadamente quatro anos, começamos a enfrentar dificuldades para contratar, principalmente diante do alto custo tributário brasileiro. O faturamento também começou a cair, e chegamos a uma situação em que os próprios sócios precisavam colocar dinheiro na empresa duas ou três vezes por ano.</p>
+      <p>Além disso, eu e minha esposa já não nos enxergávamos naquele modelo de negócio nos anos seguintes. Percebemos que precisávamos encontrar um novo caminho.</p>
+    </div>
+  </div>
+</section>
+
+<aside class="pausa escuro"><p class="revela">“Uma fábrica de caixas de MDF<br><em>se transformou em uma operação de brindes corporativos.</em>”</p></aside>
+
+<!-- 7. FAMÍLIA E NEGÓCIO DIGITAL -->
+<section id="familia" class="capitulo branco" data-capitulo="Família">
+  <div class="cab revela">
+    <p class="sobre">Capítulo 11</p>
+    <h2>A paternidade e o nascimento de um novo negócio</h2>
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p class="abre">Depois de três anos de casamento, tivemos nosso filho.</p>
+    </div>
+    <figure class="foto larga revela"><img src="img/nascimento-960.webp" srcset="img/nascimento-480.webp 480w, img/nascimento-960.webp 960w, img/nascimento-1280.webp 1280w" sizes="(max-width: 1100px) 100vw, 1040px" width="1280" height="854" alt="Jonathan segurando o filho recém-nascido ao lado de Pâmela, junto à janela" loading="lazy" decoding="async"><figcaption>Os primeiros dias do nosso filho</figcaption></figure>
+  </div>
+  <div class="corpo duas">
+    <div class="texto revela">
+      <p>Antes mesmo de ele nascer, minha esposa já estudava muito sobre maternidade, desenvolvimento infantil e cada fase do bebê. Com o tempo, ela começou a compartilhar seus conhecimentos e experiências no TikTok.</p>
+      <p>O que começou como compartilhamento de conteúdo despertou o interesse de outras mães. Cerca de seis meses depois, algumas seguidoras começaram a perguntar por que ela não criava um grupo para tirar dúvidas diretamente com ela. Uma delas chegou a dizer que pagaria para participar.</p>
+      <p>Foi assim que surgiu o <strong>Clube de Mães</strong>. Depois, percebendo a dificuldade de muitas famílias para estabelecer uma rotina de sono para os bebês, surgiu outro produto: <strong>A Rotina Ideal</strong>.</p>
+      <p>Em aproximadamente um ano e meio, a empresa da minha esposa passou de MEI para Simples Nacional.</p>
+    </div>
+    <figure class="foto revela"><img src="img/nascimento-pb-960.webp" srcset="img/nascimento-pb-480.webp 480w, img/nascimento-pb-960.webp 960w, img/nascimento-pb-1280.webp 1280w" sizes="(max-width: 800px) 100vw, 560px" width="1280" height="1280" alt="Jonathan, Pâmela e o bebê na maternidade, em preto e branco" loading="lazy" decoding="async"><figcaption>O dia em que ele chegou</figcaption></figure>
+  </div>
+  <div class="corpo duas invertida">
+    <div class="texto revela">
+      <p class="pergunta">E onde eu entrei nessa história?</p>
+      <p>Com a experiência em criação de sites, e-commerce, marketing, empreendedorismo, gestão e financeiro, comecei a estruturar a operação digital.</p>
+      <p>Criei o site para permitir que ela escalasse o negócio e cuidei da parte financeira, dos processos e da organização fiscal.</p>
+      <p>Hoje trabalhamos juntos, construindo e administrando nossos negócios pelas redes sociais e no ambiente digital. Essa experiência me mostrou que é possível construir uma empresa digital sem depender de uma estrutura física enorme.</p>
+    </div>
+    <figure class="foto alta revela"><img src="img/casal-960.webp" srcset="img/casal-480.webp 480w, img/casal-960.webp 960w" sizes="(max-width: 800px) 100vw, 560px" width="960" height="1280" alt="Jonathan e Pâmela sorrindo em uma foto no espelho" loading="lazy" decoding="async"><figcaption>Hoje, construindo juntos</figcaption></figure>
+  </div>
+</section>
+
+<!-- 8. MERCADO FINANCEIRO -->
+<section id="bolsa" class="capitulo" data-capitulo="Bolsa de valores">
+  <div class="cab revela">
+    <p class="marco">7 anos</p>
+    <p class="sobre">Capítulo 12</p>
+    <h2>Como começou minha história com a bolsa de valores</h2>
+  </div>
+  <div class="corpo duas">
+    <div class="texto revela">
+      <p class="abre">Há pouco mais de sete anos, meu pai conheceu a bolsa de valores pelo YouTube. Conforme estudava, passou a compartilhar o que aprendia comigo e com meu irmão.</p>
+      <p>Inicialmente, tentamos operar day trade. Não demorou para percebermos que aquela modalidade não combinava conosco.</p>
+      <p>Mudamos a estratégia e passamos a investir em ativos, fazendo operações de swing trade, comprando e vendendo ações.</p>
+      <p>A partir daí, estudei cada vez mais. Passei a acompanhar o mercado, entender como funcionam as empresas, os ativos, a economia, a moeda, os juros e os fatores que influenciam os investimentos.</p>
+    </div>
+    
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p>Quanto mais estudava, mais percebia que existiam problemas ainda não resolvidos de forma simples para o investidor comum. Dois me incomodavam especialmente:</p>
+    </div>
+    <ol class="dores revela">
+      <li>Controlar os investimentos e saber exatamente quanto estava ganhando ou perdendo.</li>
+      <li>Apurar o Imposto de Renda das operações na bolsa e saber quanto precisava pagar.</li>
+    </ol>
+  </div>
+</section>
+
+<aside class="pausa verde"><p class="revela">“Os problemas que eu tinha como investidor<br><em>acabaram se transformando em oportunidades de negócio.</em>”</p></aside>
+
+<!-- 9. IMPORT MONEY -->
+<section id="money" class="capitulo escuro" data-capitulo="Import Money">
+  <div class="cab revela">
+    <p class="sobre">Capítulo 13</p>
+    <h2>Nasce a Import Money</h2>
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p class="abre">Eu queria uma ferramenta que facilitasse minha própria vida de investidor: importar minhas informações, controlar os investimentos, acompanhar os resultados e entender quanto de Imposto de Renda precisava pagar.</p>
+      <p>Em vez de só procurar uma ferramenta que resolvesse o problema, decidi criar uma.</p>
+      <p>Assim surgiu a Import Money, uma plataforma para ajudar investidores a controlar seus investimentos, acompanhar resultados e organizar as informações necessárias para apurar o Imposto de Renda.</p>
+    </div>
+    <figure class="foto larga tela revela"><img src="img/tela-money-960.webp" srcset="img/tela-money-480.webp 480w, img/tela-money-960.webp 960w, img/tela-money-1280.webp 1280w" sizes="(max-width: 1100px) 100vw, 1040px" width="1280" height="800" alt="Tela do painel da Import Money com patrimônio, proventos e gráfico da carteira" loading="lazy" decoding="async"><figcaption>Tela da Import Money</figcaption></figure>
+    <div class="texto revela">
+      <p>Mais uma vez, minha curiosidade por tecnologia, minha experiência empresarial e minha vivência como usuário se encontraram. Eu estava criando uma solução para um problema que conhecia na prática.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10. IMPORT FINANCES -->
+<section id="finances" class="capitulo branco" data-capitulo="Import Finances">
+  <div class="cab revela">
+    <p class="sobre">Capítulo 14</p>
+    <h2>Nasce a Import Finances</h2>
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p class="abre">Ao me aprofundar no mercado financeiro, percebi um problema ainda maior: muitas pessoas não conseguiam organizar o próprio dinheiro.</p>
+      <p>Sabiam quanto recebiam, mas não tinham clareza sobre quanto gastavam, para onde o dinheiro ia e quanto realmente conseguiam guardar.</p>
+    </div>
+    <figure class="foto larga tela revela"><img src="img/tela-finances-960.webp" srcset="img/tela-finances-480.webp 480w, img/tela-finances-960.webp 960w, img/tela-finances-1280.webp 1280w" sizes="(max-width: 1100px) 100vw, 1040px" width="1280" height="900" alt="Tela do painel da Import Finances com saldo do mês, gastos e objetivos" loading="lazy" decoding="async"><figcaption>Tela da Import Finances</figcaption></figure>
+    <div class="texto revela">
+      <p>Foi assim que surgiu a Import Finances, uma plataforma de controle financeiro pessoal para organizar contas bancárias, cartões, receitas, despesas, patrimônio e objetivos.</p>
+      <p>A ideia era transformar informações que normalmente ficam espalhadas em uma visão organizada e fácil de entender.</p>
+      <p class="destaque">A Import Money e a Import Finances nasceram de necessidades reais que encontrei na minha própria experiência.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 11. ECONOMIA FÁCIL DE ENTENDER -->
+<section id="livro" class="capitulo" data-capitulo="O livro">
+  <div class="cab revela">
+    <p class="sobre">Capítulo 15</p>
+    <h2>Das plataformas à educação: Economia Fácil de Entender</h2>
+  </div>
+  <div class="corpo duas">
+    <div class="texto revela">
+      <p class="abre">Ao produzir conteúdo sobre mercado financeiro, investimentos e organização nas redes sociais, percebi uma dificuldade muito grande: as pessoas tinham dúvidas básicas sobre economia.</p>
+      <p>Não entendiam por que os juros sobem e descem, o que é inflação, como o Banco Central funciona, por que o dinheiro perde poder de compra, como a economia de um país funciona e de que maneira tudo isso afeta a vida delas.</p>
+    </div>
+    
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p>Percebi que não bastava ensinar alguém a investir. Era importante ensinar primeiro como funcionam o dinheiro e a economia. Afinal, como entender o mercado financeiro sem compreender os princípios básicos da economia?</p>
+      <p>Foi assim que surgiu o projeto Economia Fácil de Entender: um livro digital que explica os principais conceitos de maneira simples, didática e acessível.</p>
+      <p>Minha intenção é que qualquer pessoa consiga compreender assuntos que parecem complicados, mesmo sem nunca ter estudado economia. Quero tornar a educação econômica mais acessível.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 12. MENTORIA -->
+<section id="mentoria" class="capitulo escuro" data-capitulo="Mentoria">
+  <div class="cab revela">
+    <p class="marco">28 dias</p>
+    <p class="sobre">Capítulo 16 · Em desenvolvimento</p>
+    <h2>O próximo passo: uma mentoria</h2>
+  </div>
+  <div class="corpo">
+    <div class="texto revela">
+      <p class="abre">Minha jornada continua. Estou preparando uma mentoria de 28 dias para ensinar, desde o início, três pilares fundamentais:</p>
+    </div>
+    <ol class="pilares revela">
+      <li>Entender como funciona a economia e como ela influencia nossa vida.</li>
+      <li>Aprender a identificar e investir em boas empresas.</li>
+      <li>Desenvolver princípios sólidos de organização e controle financeiro.</li>
+    </ol>
+    <div class="dias revela" aria-hidden="true"></div>
+    <div class="texto revela">
+      <p>A proposta é reunir tudo aquilo que aprendi ao longo dos anos em uma experiência prática, organizada e acessível.</p>
+      <p>Não quero apenas falar sobre investimentos. Quero ajudar as pessoas a entenderem o dinheiro de maneira completa.</p>
+      <p class="destaque">E esse é apenas o começo de mais um projeto. Aguarde!</p>
+    </div>
+  </div>
+</section>
+
+</div><!-- /historia -->
+
+<aside class="pausa branco"><p class="revela">“Eu não queria apenas investir melhor.<br><em>Queria criar ferramentas que também ajudassem outras pessoas.</em>”</p></aside>
+
+<!-- PROJETOS -->
+<section id="projetos" class="projetos" data-capitulo="Os projetos">
+  <div class="cab revela">
+    <p class="sobre">O que nasceu dessa trajetória</p>
+    <h2>Da curiosidade pela tecnologia a plataformas e educação financeira</h2>
+  </div>
+
+  <article class="projeto revela">
+    <div class="vitrine escura"><img src="img/tela-money-960.webp" srcset="img/tela-money-480.webp 480w, img/tela-money-960.webp 960w, img/tela-money-1280.webp 1280w" sizes="(max-width: 860px) 100vw, 640px" width="1280" height="800" alt="Tela do painel da Import Money com patrimônio, proventos e gráfico da carteira" loading="lazy" decoding="async"></div>
+    <div class="ficha">
+      <p class="sobre">Plataforma para investidores</p>
+      <h3>Import Money</h3>
+      <p>Para quem deseja controlar seus investimentos, acompanhar resultados e organizar a apuração do Imposto de Renda.</p>
+      <a class="botao" href="https://importmoney.com/" target="_blank" rel="noopener">Conhecer a Import Money</a>
+    </div>
+  </article>
+
+  <article class="projeto invertida revela">
+    <div class="vitrine clara"><img src="img/tela-finances-960.webp" srcset="img/tela-finances-480.webp 480w, img/tela-finances-960.webp 960w, img/tela-finances-1280.webp 1280w" sizes="(max-width: 860px) 100vw, 640px" width="1280" height="900" alt="Tela do painel da Import Finances com saldo do mês, gastos e objetivos" loading="lazy" decoding="async"></div>
+    <div class="ficha">
+      <p class="sobre">Controle financeiro pessoal</p>
+      <h3>Import Finances</h3>
+      <p>Ajuda as pessoas a entenderem receitas, despesas, patrimônio e objetivos financeiros.</p>
+      <a class="botao" href="https://financas.importmoney.com/" target="_blank" rel="noopener">Conhecer a Import Finances</a>
+    </div>
+  </article>
+
+  <article class="projeto revela">
+    <div class="vitrine livros">
+      <div class="capas"><img src="img/livro2-525.webp" srcset="img/livro2-480.webp 480w, img/livro2-525.webp 525w" sizes="200px" width="525" height="750" alt="Capa do livro Economia Fácil de Entender, volume 2" loading="lazy" decoding="async"><img src="img/livro1-525.webp" srcset="img/livro1-480.webp 480w, img/livro1-525.webp 525w" sizes="240px" width="525" height="750" alt="Capa do livro Economia Fácil de Entender, volume 1" loading="lazy" decoding="async"><img src="img/livro3-525.webp" srcset="img/livro3-480.webp 480w, img/livro3-525.webp 525w" sizes="200px" width="525" height="750" alt="Capa do livro Economia Fácil de Entender, volume 3" loading="lazy" decoding="async"></div>
+    </div>
+    <div class="ficha">
+      <p class="sobre">Livro digital</p>
+      <h3>Economia Fácil de Entender</h3>
+      <p>Explica como funciona a economia, com inflação, juros, Selic, Banco Central, moeda e muitos outros assuntos, de maneira simples.</p>
+      <a class="botao" href="https://www.importmoney.com/economia-facil-de-entender" target="_blank" rel="noopener">Conhecer o livro</a>
+    </div>
+  </article>
+
+  <article class="projeto invertida revela">
+    <div class="vitrine mentoria" aria-hidden="true"><b>28</b><span>dias</span></div>
+    <div class="ficha">
+      <p class="sobre">Em desenvolvimento</p>
+      <h3>Mentoria de 28 dias</h3>
+      <p>Uma experiência educacional que estou preparando para ensinar economia, investimentos e organização financeira desde o zero.</p>
+      <p class="aguarde">Aguarde!</p>
+    </div>
+  </article>
+</section>
+
+<!-- 13. ENCERRAMENTO -->
+<section id="fim" class="fim escuro" data-capitulo="E continua">
+  <div class="fim-texto revela">
+    <p class="grande">Se tem uma coisa que aprendi nessa trajetória é que <em>nenhuma experiência é desperdiçada.</em></p>
+    <p>O primeiro e-commerce me ensinou sobre vendas. Os negócios que não deram certo me ensinaram sobre mercado. A experiência nas empresas me ensinou sobre gestão. A Bellas Artes me ensinou sobre transformação empresarial. Os investimentos me mostraram problemas que precisavam de soluções.</p>
+    <p>E foi assim, juntando um pouco de cada experiência, que nasceram meus projetos.</p>
+    <p>Hoje continuo com a mesma curiosidade de quando descobri a internet nos anos 2000. A diferença é que agora, além de descobrir coisas novas, quero construí-las.</p>
+    <p class="assina">Jonathan Souza</p>
+    <p class="cargo">Empreendedor | Criador de projetos digitais | Investimentos e educação financeira</p>
+    <p class="continua-fim">A história continua.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape escuro">
+  <p>© Jonathan Souza</p>
+  <p><a href="#inicio">Voltar ao começo</a></p>
+</footer>
+
+<script>(function () {
+  var botao = document.querySelector('.abrir'), indice = document.getElementById('indice');
+  var barra = document.querySelector('.progresso i'), agora = document.querySelector('.agora');
+
+  // os 28 quadradinhos da mentoria
+  var dias = document.querySelector('.dias');
+  for (var d = 1; dias && d <= 28; d++) dias.appendChild(document.createElement('i')).textContent = d;
+
+  function abrir(sim) {
+    indice.hidden = !sim;
+    botao.setAttribute('aria-expanded', String(sim));
+    botao.textContent = sim ? 'Fechar' : 'Capítulos';
+  }
+  botao.addEventListener('click', function () { abrir(indice.hidden); });
+  indice.addEventListener('click', function (e) { if (e.target.closest('a')) abrir(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !indice.hidden) { abrir(false); botao.focus(); }
+  });
+
+  var capitulos = [].slice.call(document.querySelectorAll('[data-capitulo]')), pedido = false;
+  function rolou() {
+    pedido = false;
+    var total = document.documentElement.scrollHeight - innerHeight;
+    barra.style.transform = 'scaleX(' + (total > 0 ? Math.min(1, scrollY / total) : 0) + ')';
+    var nome = '';
+    capitulos.forEach(function (c) { if (c.getBoundingClientRect().top < innerHeight * 0.45) nome = c.dataset.capitulo; });
+    if (agora.textContent !== nome) agora.textContent = nome;
+  }
+  addEventListener('scroll', function () { if (!pedido) { pedido = true; requestAnimationFrame(rolou); } }, { passive: true });
+  rolou();
+
+  var itens = document.querySelectorAll('.revela');
+  if (!('IntersectionObserver' in window)) { itens.forEach(function (i) { i.classList.add('visto'); }); return; }
+  var olho = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      // o que já ficou para cima (salto pelo índice) também aparece
+      if (e.isIntersecting || e.boundingClientRect.top < 0) { e.target.classList.add('visto'); olho.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -6% 0px' });
+  itens.forEach(function (i) { olho.observe(i); });
+})();
+</script>
+</body>
+</html>

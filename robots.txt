@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://minhahistoria.importmoney.com/sitemap.xml
