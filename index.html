@@ -126,6 +126,10 @@ figcaption{font:400 italic 15px/1.5 var(--titulo);color:var(--suave);padding-top
 .mural > .foto img{width:100%;border-radius:2px;aspect-ratio:4/3;object-fit:cover;object-position:50% 30%}
 .mural > .foto.retrato img{aspect-ratio:4/5}
 .mural > .foto.retrato:first-child:not(:only-of-type){width:66%}
+.mural > .foto.capa:first-child img{aspect-ratio:auto}
+.mural > .foto.capa:only-of-type{width:74%}
+.mural > .foto.capa figcaption{display:none}
+.junto{white-space:nowrap}
 /* as demais se encaixam por cima da primeira, duas a duas */
 .mural > .foto ~ .foto{grid-column:auto;width:104%;margin-top:-34px;rotate:2deg;z-index:1}
 .mural > .foto ~ .foto ~ .foto{justify-self:end;rotate:-1.4deg;margin-top:-18px;z-index:2}
@@ -247,7 +251,7 @@ figcaption{font:400 italic 15px/1.5 var(--titulo);color:var(--suave);padding-top
   <ol>
     <li><a href="#infancia"><b>1991</b> Curiosidade pela tecnologia</a></li>
     <li><a href="#senac"><b>2011</b> O mundo empresarial</a></li>
-    <li><a href="#gravatas"><b>1º negócio</b> Gravatas e cintos</a></li>
+    <li><a href="#gravatas"><b>1º negócio</b> Gravatas e acessórios</a></li>
     <li><a href="#faculdade"><b>Até 2019</b> Administração e imobiliária</a></li>
     <li><a href="#divulgapao"><b>A franquia</b> Divulgapão</a></li>
     <li><a href="#dersa"><b>2 anos</b> Setor público</a></li>
@@ -330,7 +334,7 @@ figcaption{font:400 italic 15px/1.5 var(--titulo);color:var(--suave);padding-top
   <div class="cab revela">
     <p class="marco">R$ 1 mil</p>
     <p class="sobre">Capítulo 3</p>
-    <h2>Meu primeiro negócio: um e-commerce de gravatas e cintos</h2>
+    <h2>Meu primeiro negócio: um <span class="junto">e-commerce</span> de gravatas e acessórios</h2>
   </div>
   <div class="lado">
     <div class="texto revela">
@@ -399,7 +403,7 @@ figcaption{font:400 italic 15px/1.5 var(--titulo);color:var(--suave);padding-top
 
 <section id="divulgapao" class="capitulo branco" data-capitulo="Divulgapão">
   <div class="cab revela">
-    <p class="marco">2 anúncios</p>
+    <p class="marco">3 anúncios</p>
     <p class="sobre">Capítulo 6</p>
     <h2>Divulgapão: o negócio que parecia perfeito, mas não deu certo</h2>
   </div>
@@ -411,14 +415,15 @@ figcaption{font:400 italic 15px/1.5 var(--titulo);color:var(--suave);padding-top
     
     <p>Fazíamos parcerias com padarias, entregando os sacos de pão de graça em troca de poder vender os espaços publicitários.</p>
       <p>Começamos a trabalhar. Batemos de porta em porta, fizemos inúmeras ligações e tentamos apresentar o negócio para comerciantes.</p>
-    <p class="resultado revela"><b>2</b><span>anúncios fechados em aproximadamente dois a três meses.</span></p>
+    <p class="resultado revela"><b>3</b><span>anúncios fechados em aproximadamente dois a três meses.</span></p>
     <p>Foi um grande fracasso. Percebemos que o modelo não estava funcionando como imaginávamos e decidimos desistir.</p>
       <p class="destaque">Uma boa ideia no papel não significa necessariamente um bom negócio na prática.</p>
     </div>
     <div class="mural">
       <figure class="foto revela"><img src="img/pao-caixas-960.webp" srcset="img/pao-caixas-480.webp 480w, img/pao-caixas-960.webp 960w, img/pao-caixas-1600.webp 1600w" sizes="(max-width: 860px) 80vw, 360px" width="1600" height="900" alt="Caixas cheias de sacos de pão com anúncios impressos" loading="lazy" decoding="async"><figcaption>Os sacos de pão</figcaption></figure>
       <figure class="foto revela"><img src="img/pao-padaria-960.webp" srcset="img/pao-padaria-480.webp 480w, img/pao-padaria-960.webp 960w, img/pao-padaria-1600.webp 1600w" sizes="(max-width: 860px) 80vw, 360px" width="1600" height="900" alt="Saco de pão com publicidade sobre a balança de uma padaria" loading="lazy" decoding="async"><figcaption>Na padaria</figcaption></figure>
-      <ul class="notas revela"><li><b>Jardim Paulista</b><span>a nossa região</span></li><li><b>2 anúncios</b><span>em 2 a 3 meses</span></li></ul>
+      <figure class="foto revela"><img src="img/pao-balcao-960.webp" srcset="img/pao-balcao-480.webp 480w, img/pao-balcao-960.webp 960w, img/pao-balcao-1300.webp 1300w" sizes="(max-width: 860px) 80vw, 360px" width="1300" height="731" alt="Sacos de pão com anúncios empilhados no balcão de uma padaria, ao lado de cestos de pães" loading="lazy" decoding="async"><figcaption>No balcão da padaria</figcaption></figure>
+      <ul class="notas revela"><li><b>Jardim Paulista</b><span>a nossa região</span></li><li><b>3 anúncios</b><span>em 2 a 3 meses</span></li></ul>
     </div>
   </div>
 </section>
@@ -440,7 +445,7 @@ figcaption{font:400 italic 15px/1.5 var(--titulo);color:var(--suave);padding-top
       <p>Não me identificava com aquela cultura profissional. Quando meu contrato de estágio terminou, precisei procurar uma nova oportunidade.</p>
     </div>
     <div class="mural">
-      <figure class="foto revela"><img src="img/dersa-960.webp" srcset="img/dersa-480.webp 480w, img/dersa-960.webp 960w, img/dersa-1200.webp 1200w" sizes="(max-width: 860px) 80vw, 360px" width="1200" height="900" alt="Mesa de escritório coberta de papéis e pastas" loading="lazy" decoding="async"><figcaption>Minha mesa na DERSA</figcaption></figure>
+      <figure class="foto revela"><img src="img/dersa-960.webp" srcset="img/dersa-480.webp 480w, img/dersa-960.webp 960w, img/dersa-1200.webp 1200w" sizes="(max-width: 860px) 80vw, 360px" width="1200" height="900" alt="Mesa de escritório coberta de papéis e pastas" loading="lazy" decoding="async"><figcaption>A mesa do meu chefe</figcaption></figure>
       <ul class="notas revela"><li><b>2 anos</b><span>de estágio na DERSA</span></li></ul>
     </div>
   </div>
@@ -646,7 +651,7 @@ figcaption{font:400 italic 15px/1.5 var(--titulo);color:var(--suave);padding-top
       <p>Minha intenção é que qualquer pessoa consiga compreender assuntos que parecem complicados, mesmo sem nunca ter estudado economia. Quero tornar a educação econômica mais acessível.</p>
     </div>
     <div class="mural">
-      <figure class="foto revela retrato"><img src="img/livro1-525.webp" srcset="img/livro1-480.webp 480w, img/livro1-525.webp 525w" sizes="(max-width: 860px) 80vw, 360px" width="525" height="750" alt="Capa do livro Economia Fácil de Entender, volume 1" loading="lazy" decoding="async"></figure>
+      <figure class="foto revela retrato capa"><img src="img/livro1-525.webp" srcset="img/livro1-480.webp 480w, img/livro1-525.webp 525w" sizes="(max-width: 860px) 80vw, 360px" width="525" height="750" alt="Capa do livro Economia Fácil de Entender, volume 1" loading="lazy" decoding="async"></figure>
       
       <ul class="notas revela"><li><b>Livro digital</b><span>economia sem complicação</span></li></ul>
     </div>
@@ -695,7 +700,7 @@ figcaption{font:400 italic 15px/1.5 var(--titulo);color:var(--suave);padding-top
       <p class="sobre">Plataforma para investidores</p>
       <h3>Import Money</h3>
       <p>Para quem deseja controlar seus investimentos, acompanhar resultados e organizar a apuração do Imposto de Renda.</p>
-      <a class="botao" href="https://importmoney.com/" target="_blank" rel="noopener">Conhecer a Import Money</a>
+      <a class="botao" href="https://invest.importmoney.com/" target="_blank" rel="noopener">Conhecer a Import Money</a>
     </div>
   </article>
 
